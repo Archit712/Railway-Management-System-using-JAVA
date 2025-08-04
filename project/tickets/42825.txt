@@ -1,0 +1,9 @@
+----------------------------------------------------------------------------
+Ticket Number: 42825
+Train Name: Gareeb Rath
+Starting Station: dssdd
+Destination: sdsd
+The number of seats alloted on this ticket number:2
+The total price of 2 tickets will be 100
+Ticket Type : AC2
+----------------------------------------------------------------------------

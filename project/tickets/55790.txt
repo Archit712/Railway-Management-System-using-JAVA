@@ -1,0 +1,9 @@
+----------------------------------------------------------------------------
+Ticket Number: 55790
+Train Name: Gareeb Rath
+Starting Station: sdds
+Destination: sds
+The number of seats alloted on this ticket number:3
+The total price of 3 tickets will be 150
+Ticket Type : AC1
+----------------------------------------------------------------------------
